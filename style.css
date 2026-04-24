@@ -1,0 +1,936 @@
+/* shrift section */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+:root {
+    --main-shrift: 'Poppins'
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* container section */
+.container {
+    max-width: 90%;
+    margin: auto;
+}
+
+/* header navbar section */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 120px;
+}
+
+
+
+.nav__logo img {
+    width: 106px;
+}
+
+.nav__menu ul {
+    display: flex;
+    gap: 24px;
+    list-style: none;
+}
+
+.nav__menu a {
+    text-decoration: none;
+    font-size: 20px;
+    font-weight: 500;
+    font-family: var(--main-shrift);
+    color: hsla(200, 19%, 18%, 1);
+    text-transform: capitalize;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.nav__btn button {
+    width: 220px;
+    height: 70px;
+    border-radius: 5px;
+    border: 2px solid hsla(200, 19%, 18%, 1);
+    font-size: 24px;
+    font-weight: 400;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.nav__btn button:hover {
+    background-color: rgb(50, 65, 72);
+    color: #fff;
+    transform: scale(1.1);
+}
+
+/* header hero section */
+.hero__section {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    margin-top: 70px;
+}
+
+.hero__text h1 {
+    position: relative;
+    font-size: 64px;
+    font-weight: 600;
+    color: hsla(0, 0%, 0%, 1);
+    font-family: var(--main-shrift);
+}
+
+.hero__text img {
+    position: absolute;
+    left: 450px;
+    top: 350px;
+}
+
+.hero__text p {
+    font-size: 24px;
+    font-weight: 400;
+    color: hsla(223, 11%, 60%, 1);
+    font-family: var(--main-shrift);
+    margin: 45px 0 70px;
+    max-width: 550px;
+    width: 100%;
+    line-height: 1.6;
+}
+
+.hero__text button {
+    width: 330px;
+    height: 90px;
+    border-radius: 15px;
+    border: none;
+    background-color: hsla(200, 19%, 18%, 1);
+    cursor: pointer;
+    font-size: 30px;
+    font-weight: 400;
+    color: hsla(0, 0%, 100%, 1);
+    transition: all 0.3s ease;
+}
+
+.hero__text button:hover {
+    background: #1c1f20;
+    color: rgb(255, 253, 253);
+    transform: scale(1.1);
+}
+
+.hero__img img {
+    width: 100%;
+    height: auto;
+    margin-top: 15px;
+}
+
+/* skills section */
+.skills__main-section {
+    margin-top: 150px;
+}
+
+.skills__display-section {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.skills__title {
+    font-size: 48px;
+    font-weight: 600;
+    color: hsla(0, 0%, 0%, 1);
+    text-align: center;
+    font-family: var(--main-shrift);
+    transform: translateY(-50px);
+}
+
+/* skills speaking section */
+.skills__speaking {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+
+    width: 435px;
+    height: 894px;
+    background-color: hsla(0, 0%, 96%, 1);
+    border-radius: 10px;
+    padding: 35px;
+}
+
+.skills__speaking img {
+    transform: translateY(-30px);
+}
+
+.skills__speaking h3 {
+    font-size: 30px;
+    font-weight: 600;
+    color: hsla(200, 19%, 18%, 1);
+    font-family: var(--main-shrift);
+}
+
+.skills__speaking p {
+    font-size: 16px;
+    font-weight: 400;
+    color: hsla(223, 11%, 60%, 1);
+    font-family: var(--main-shrift);
+    margin: 24px 0;
+}
+
+.skills__speaking button {
+    width: 230px;
+    height: 60px;
+    border: none;
+    border-radius: 5px;
+    background-color: hsla(200, 19%, 18%, 1);
+    font-family: var(--main-shrift);
+    font-size: 18px;
+    font-weight: 500;
+    color: hsla(0, 0%, 100%, 1);
+    margin-top: 20px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+}
+
+.skills__speaking button:hover {
+    background-color: rgb(37, 49, 55);
+    transform: scale(1.1);
+}
+
+/* skills writting section */
+.skills__writting {
+    width: 434px;
+    height: 531px;
+    background-color: hsla(0, 0%, 96%, 1);
+    border-radius: 10px;
+    padding: 35px;
+}
+
+.skills__writting img {
+    width: 250px;
+    text-align: center;
+}
+
+.skills__writting h3 {
+    font-size: 30px;
+    font-weight: 600;
+    color: hsla(200, 19%, 18%, 1);
+    font-family: var(--main-shrift);
+}
+
+.skills__writting p {
+    font-size: 16px;
+    font-weight: 400;
+    color: hsla(223, 11%, 60%, 1);
+    font-family: var(--main-shrift);
+}
+
+.skills__writting button {
+    width: 230px;
+    height: 60px;
+    border: none;
+    border-radius: 5px;
+    background-color: hsla(200, 19%, 18%, 1);
+    font-family: var(--main-shrift);
+    font-size: 18px;
+    font-weight: 500;
+    color: hsla(0, 0%, 100%, 1);
+    margin-top: 20px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+}
+
+.skills__writting button:hover {
+    background-color: rgb(37, 49, 55);
+    transform: scale(1.1);
+}
+
+
+/* skills reading section */
+.skills__reading {
+    width: 434px;
+    height: 531px;
+    background-color: hsla(0, 0%, 96%, 1);
+    border-radius: 10px;
+    padding: 35px;
+}
+
+.skills__reading h3 {
+    font-size: 30px;
+    font-weight: 600;
+    color: hsla(200, 19%, 18%, 1);
+    font-family: var(--main-shrift);
+}
+
+.skills__reading p {
+    font-size: 16px;
+    font-weight: 400;
+    color: hsla(223, 11%, 60%, 1);
+    font-family: var(--main-shrift);
+}
+
+.skills__reading button {
+    width: 230px;
+    height: 60px;
+    border: none;
+    border-radius: 5px;
+    background-color: hsla(200, 19%, 18%, 1);
+    font-family: var(--main-shrift);
+    font-size: 18px;
+    font-weight: 500;
+    color: hsla(0, 0%, 100%, 1);
+    margin-top: 20px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+}
+
+.skills__reading button:hover {
+    background-color: rgb(37, 49, 55);
+    transform: scale(1.1);
+}
+
+/* skills listening section */
+.skills__listening {
+    display: flex;
+    justify-content: space-between;
+    width: 885px;
+    height: 343px;
+    background-color: hsla(0, 0%, 96%, 1);
+    border-radius: 10px;
+    padding: 35px;
+    margin-left: 458px;
+    margin-top: 0;
+    margin-top: -365px;
+}
+
+.skills__listening-text h3 {
+    font-size: 30px;
+    font-weight: 600;
+    color: hsla(200, 19%, 18%, 1);
+    font-family: var(--main-shrift);
+}
+
+.skills__listening-text p {
+    font-size: 16px;
+    font-weight: 400;
+    color: hsla(223, 11%, 60%, 1);
+    font-family: var(--main-shrift);
+    margin: 20px 0;
+    max-width: 320px;
+    line-height: 1.6;
+}
+
+.skills__listening-text button {
+    width: 230px;
+    height: 60px;
+    border: none;
+    border-radius: 5px;
+    background-color: hsla(200, 19%, 18%, 1);
+    font-family: var(--main-shrift);
+    font-size: 18px;
+    font-weight: 500;
+    color: hsla(0, 0%, 100%, 1);
+    margin-top: 20px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+}
+
+.skills__listening-text button:hover {
+    background-color: rgb(37, 49, 55);
+    transform: scale(1.1);
+}
+
+
+/* about us section */
+.about__us {
+    margin: 150px 0;
+}
+
+.about__us-section {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.about__us-text-section h2 {
+    font-size: 48px;
+    font-weight: 600;
+    color: hsla(0, 0%, 0%, 1);
+    font-family: var(--main-shrift);
+}
+
+.about__us-text-section p {
+    font-size: 20px;
+    font-weight: 400;
+    color: hsla(223, 11%, 60%, 1);
+    font-family: var(--main-shrift);
+    margin: 35px 0;
+    max-width: 650px;
+    line-height: 1.6;
+}
+
+.about__us-number-title-parent {
+    display: flex;
+    justify-content: space-between;
+}
+
+.about__us-number-title {
+    display: flex;
+    flex-direction: column;
+}
+
+.about__us-number-title h2 {
+    font-size: 48px;
+    font-weight: 600;
+    font-family: var(--main-shrift);
+    color: hsla(223, 25%, 22%, 1);
+    margin: 0;
+}
+
+.about__us-number-title p {
+    font-size: 20px;
+    font-weight: 400;
+    font-family: var(--main-shrift);
+    color: hsla(223, 11%, 60%, 1);
+    margin: 0;
+}
+
+/* pricing section */
+.pricing__title {
+    font-size: 48px;
+    font-weight: 600;
+    font-family: var(--main-shrift);
+    color: hsla(0, 0%, 0%, 1);
+    text-align: center;
+    transform: translateY(-40px);
+}
+
+.pricing__display {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+}
+
+.online-course img,
+.online__classes img,
+.personal__tuition img {
+    width: 100%;
+    height: 250px;
+    object-fit: contain;
+}
+
+.online-course h3,
+.online__classes h3,
+.personal__tuition h3 {
+    font-size: 30px;
+    font-weight: 600;
+    font-family: var(--main-shrift);
+    color: hsla(200, 19%, 18%, 1);
+    margin-top: 24px;
+}
+
+.online-course p,
+.online__classes p,
+.personal__tuition p {
+    font-size: 20px;
+    font-weight: 400;
+    font-family: var(--main-shrift);
+    color: hsla(223, 25%, 22%, 1);
+    margin: 20px 0;
+    max-width: 400px;
+    line-height: 1.6;
+}
+
+.online-course,
+.online__classes,
+.personal__tuition {
+    display: flex;
+    flex-direction: column;
+}
+
+.main-pricing {
+    margin-top: auto;
+}
+
+.main-pricing {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 240px;
+    height: 45px;
+    background-color: hsla(0, 0%, 93%, 1);
+    border-radius: 5px;
+    margin-top: auto;
+}
+
+.main-pricing p {
+    font-size: 30px;
+    font-weight: 400;
+    font-family: var(--main-shrift);
+    color: hsla(200, 19%, 18%, 1)
+}
+
+.main-pricing span {
+    font-size: 18px;
+    font-weight: 400;
+    font-family: var(--main-shrift);
+    color: hsla(200, 11%, 37%, 1);
+}
+
+
+.pricing__display>div:nth-child(2) .main-pricing,
+.pricing__display>div:nth-child(3) .main-pricing {
+    margin-top: 20px;
+}
+
+
+/* form contact us section */
+.form__contact-us {
+    margin-top: 120px;
+}
+
+.form__main-display {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.form__input h2 {
+    font-size: 48px;
+    font-weight: 600;
+    font-family: var(--main-shrift);
+    color: hsla(0, 0%, 0%, 1);
+}
+
+.form__input p {
+    font-size: 20px;
+    font-weight: 400;
+    font-family: var(--main-shrift);
+    color: hsla(223, 11%, 60%, 1);
+    margin: 30px 0;
+    max-width: 670px;
+    line-height: 1.6;
+}
+
+.input__display input {
+    width: 450px;
+    height: 80px;
+    border-radius: 10px;
+    border: 1px solid hsla(223, 11%, 60%, 1);
+    padding: 20px;
+}
+
+.input__display button {
+    width: 264px;
+    height: 80px;
+    border: none;
+    border-radius: 10px;
+    background-color: hsla(200, 19%, 18%, 1);
+    font-size: 20px;
+    font-weight: 500;
+    font-family: var(--main-shrift);
+    color: hsla(0, 0%, 100%, 1);
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+}
+
+.input__display button:hover {
+    background-color: rgb(37, 49, 55);
+    transform: scale(1.1);
+}
+
+hr {
+    width: 90%;
+    border: 1px solid rgb(126, 129, 130);
+    text-align: center;
+    transform: translateX(75px) translateY(60px);
+}
+
+/* footer section */
+.footer__display {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 120px 0 50px;
+}
+
+.footer__text p {
+    font-size: 20px;
+    font-weight: 400;
+    font-family: var(--main-shrift);
+    color: hsla(223, 11%, 60%, 1);
+}
+
+
+
+
+/* 992 px uchun responsive */
+@media (max-width: 992px) {
+    .container {
+        max-width: 90%;
+        margin: auto;
+    }
+
+    /*header  navbar section */
+    .navbar {
+        height: 100px;
+    }
+
+    .nav__logo img {
+        width: 80px;
+    }
+
+    .nav__menu ul {
+        display: flex;
+        gap: 20px;
+    }
+
+    .nav__menu a {
+        font-size: 1rem;
+    }
+
+    .nav__btn button {
+        width: 160px;
+        height: 50px;
+        font-size: 1.1rem;
+    }
+
+
+    /* header hero section */
+    .hero__section {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+
+        margin-top: 60px;
+    }
+
+    .hero__text h1 {
+        position: relative;
+        font-size: 3rem;
+    }
+
+    .hero__text img {
+        width: 100px
+    }
+
+    .hero__text img {
+        position: absolute;
+        left: 320px;
+        top: 250px;
+    }
+
+    .hero__text p {
+        font-size: 1.25rem;
+        margin: 35px 0 60px;
+        text-align: justify;
+    }
+
+    .hero__text button {
+        width: 292px;
+        height: 80px;
+        font-size: 1.8rem;
+    }
+
+    .hero__img img {
+        width: 100%;
+        height: auto;
+        margin-top: 15px;
+    }
+
+    /* skills section */
+    .skills__main-section {
+        margin-top: 130px;
+    }
+
+    .skills__display-section {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 20px;
+    }
+
+    .skills__title {
+        font-size: 2.25rem;
+    }
+
+
+    /* skills speaking section */
+    .skills__speaking {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+
+        width: 31%;
+        height: 755px;
+        padding: 1.8rem;
+    }
+
+    .skills__speaking img {
+        width: 100%;
+        object-fit: cover;
+    }
+
+    .skills__speaking h3 {
+        font-size: 22px;
+    }
+
+    .skills__speaking p {
+        font-size: 14px;
+        margin: 20px 0;
+        max-width: 400px;
+    }
+
+    .skills__speaking button {
+        width: 196px;
+        height: 57px;
+        font-size: 1.1rem;
+        margin-top: 20px;
+    }
+
+
+    /* skills writting section */
+    .skills__writting {
+        width: 31%;
+        height: 441px;
+        padding: 1.5rem;
+    }
+
+    .skills__writting img {
+        width: 100%;
+        height: 150px;
+        text-align: center;
+        object-fit: cover;
+    }
+
+    .skills__writting h3 {
+        font-size: 1.3rem;
+    }
+
+    .skills__writting p {
+        font-size: 0.8rem;
+    }
+
+    .skills__writting button {
+        width: 196px;
+        height: 57px;
+        font-size: 1.1rem;
+    }
+
+
+    /* skills reading section */
+    .skills__reading {
+        width: 31%;
+        height: 441px;
+        padding: 1.5rem;
+    }
+
+    .skills__reading img {
+        width: 100%;
+        object-fit: cover;
+    }
+
+    .skills__reading h3 {
+        font-size: 1.3rem;
+    }
+
+    .skills__reading p {
+        font-size: 0.8rem;
+    }
+
+    .skills__reading button {
+        width: 196px;
+        height: 57px;
+        font-size: 1.1rem;
+        margin-top: 35px;
+    }
+
+
+    /* skills listening section */
+    .skills__listening {
+        display: flex;
+        justify-content: space-between;
+        width: 64%;
+        height: 300px;
+        padding: 1.5rem;
+        margin-left: 292px;
+        margin-top: -322px;
+    }
+
+    .skills__listening-text h3 {
+        font-size: 1.3rem;
+    }
+
+    .skills__listening-text p {
+        font-size: 0.8rem;
+    }
+
+    .skills__listening-text button {
+        width: 196px;
+        height: 57px;
+        font-size: 1.1rem;
+    }
+
+    .skills__listening-img img {
+        width: 100%;
+        height: auto;
+        object-fit: cover;
+    }
+
+
+    /* about us section */
+    .about__us {
+        margin: 130px 0;
+    }
+
+    .about__us-section {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    }
+
+    .about__us-text-section h2 {
+        font-size: 2.2rem;
+    }
+
+    .about__us-text-section p {
+        font-size: 1rem;
+        margin: 1.8rem 0;
+    }
+
+    .about__us-number-title-parent {
+        display: flex;
+        justify-content: space-between;
+    }
+
+    .about__us-number-title {
+        display: flex;
+        flex-direction: column;
+    }
+
+    .about__us-number-title h2 {
+        font-size: 1.8rem;
+        margin: 0;
+    }
+
+    .about__us-number-title p {
+        font-size: 1rem;
+        margin: 0;
+    }
+
+    .about__us-img-section img {
+        width: 100%;
+        height: auto;
+        object-fit: cover;
+    }
+
+
+    /* pricing section */
+    .pricing__title {
+        font-size: 2.25rem;
+        transform: translateY(-40px);
+    }
+
+    .pricing__display {
+        display: flex;
+        justify-content: space-between;
+        align-items: flex-start;
+    }
+
+    .online-course img,
+    .online__classes img,
+    .personal__tuition img {
+        width: 100%;
+        height: 200px;
+        object-fit: cover;
+    }
+
+    .online-course h3,
+    .online__classes h3,
+    .personal__tuition h3 {
+        font-size: 1.3rem;
+        margin-top: 1.2rem;
+    }
+
+    .online-course p,
+    .online__classes p,
+    .personal__tuition p {
+        font-size: 1.25rem;
+    }
+
+    .main-pricing {
+        width: 205px;
+        height: 40px;
+    }
+
+    .main-pricing p {
+        font-size: 1.5rem;
+    }
+
+    .main-pricing span {
+        font-size: 1rem;
+    }
+
+    .pricing__display>div:nth-child(2) .main-pricing,
+    .pricing__display>div:nth-child(3) .main-pricing {
+        margin-top: 28px;
+    }
+
+
+    /* form contact us section */
+    .form__contact-us {
+        margin-top: 100px;
+    }
+
+    .form__img img {
+        width: 100%;
+        height: auto;
+        object-fit: cover;
+    }
+
+    .form__input h2 {
+        font-size: 2.25rem;
+    }
+
+    .form__input p {
+        font-size: 1rem;
+        margin: 24px 0;
+    }
+
+    .input__display input {
+        width: 290px;
+        height: 60px;
+        padding: 1rem;
+        margin-right: 0.5rem;
+    }
+
+    .input__display button {
+        width: 180px;
+        height: 60px;
+        font-size: 1rem;
+    }
+
+    hr {
+        border: 1px solid rgb(216, 222, 223);
+        transform: translateX(75px) translateY(80px);
+    }
+
+
+    /* footer section */
+    .footer__display {
+        margin: 100px 0 40px;
+    }
+
+    .footer__logo img {
+        width: 80px;
+    }
+
+    .footer__text p {
+        font-size: 1rem;
+    }
+
+
+}
